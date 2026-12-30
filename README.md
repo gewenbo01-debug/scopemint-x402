@@ -1,6 +1,8 @@
 # ScopeMint x402 · AI Coding Agent Anti-Sabotage & Scope Contract Firewall
 
 [![ScopeMint MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/scopemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/scopemint-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-scopemint-x402-f9d2fb9a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-scopemint-x402-f9d2fb9a)
+
 
 Deterministic `<5ms` zero-DB git diff firewall catching silent AI coding agent sabotage: out-of-scope edits (`SCP-01`), deleted test assertions & `.skip()` injection (`SCP-02`), auth/402 guard bypasses (`SCP-03`), `@ts-ignore`/`eslint-disable`/empty catch suppression (`SCP-04`), wallet `payTo` address tampering (`SCP-05`), function body hollowing (`SCP-06`), covert `eval`/`fetch`/`spawn` injections (`SCP-07`), unscoped `postinstall`/dependency creep (`SCP-08`), TLS/policy downgrades (`SCP-09`), and PR blast-radius overflow (`SCP-10`).
 
