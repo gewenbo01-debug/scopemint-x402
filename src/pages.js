@@ -141,7 +141,7 @@ export function renderHomePage() {
         <a href="#tester" class="btn">Audit Git Diff Free</a>
         <a href="#kit" class="btn btn-ghost">Self-Host $19 Kit (${kit.filesCount} Files)</a>
         <a href="${esc(HUB_URL)}?tier=starter#bundle-checkout" class="btn btn-ghost" target="_blank" rel="noopener">⚡ $9 Top-5 Starter Pack</a>
-        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=scopemint-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 119 Kits ($59)</a>
+        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=scopemint-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 121 Kits ($59)</a>
       </div>
     </section>
 
@@ -212,7 +212,7 @@ export function renderHomePage() {
             <td><a href="/api/sample-kit">Download Free 2-File Sample ZIP</a></td>
           </tr>
           <tr>
-            <td><strong>⚡ Starter Pack ($9) or All 119 Kits ($59)</strong></td>
+            <td><strong>⚡ Starter Pack ($9) or All 121 Kits ($59)</strong></td>
             <td><a href="${esc(HUB_URL)}?tier=starter#bundle-checkout" target="_blank" rel="noopener">Sovereign AI Hub ($9 / $59)</a></td>
             <td>Includes CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard or full 111-kit suite</td>
           </tr>
