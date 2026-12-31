@@ -8,7 +8,7 @@ Deterministic `<5ms` zero-DB git diff firewall catching silent AI coding agent s
 
 - **Live:** [scopemint.psyverse.fun](https://scopemint.psyverse.fun)
 - **Remote MCP:** `https://scopemint.psyverse.fun/mcp`
-- **All-111-Kit Bundle ($59):** [sovereign-ai.psyverse.fun](https://sovereign-ai.psyverse.fun)
+- **All-119-Kit Bundle ($59):** [sovereign-ai.psyverse.fun](https://sovereign-ai.psyverse.fun)
 - **Top-5 Starter Pack ($9):** [sovereign-ai.psyverse.fun/?tier=starter](https://sovereign-ai.psyverse.fun/?tier=starter#bundle-checkout)
 - **Direct Settlement:** [psyverse.fun/payment](https://psyverse.fun/payment) (`gewenbo.eth`)
 
